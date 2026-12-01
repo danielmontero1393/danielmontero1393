@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Daniel Montero 👋
 
-<!--
-**danielmontero1393/danielmontero1393** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems Engineer based in Canada. I design, build, and test software,
+and I'm currently focused on [backend APIs and AI agents].
 
-Here are some ideas to get you started:
+## What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Description | Stack | Status |
+|---|---|---|---|
+| REST API | Production-style API with auth, tests, and CI | [FastAPI, PostgreSQL, Docker] | 🚧 In progress |
+| AI Agent | Tool-using agent with evaluations | [Python, Claude API] | 📋 Planned |
+| MCP Server | Exposes an API as tools for AI agents | [Python, MCP] | 📋 Planned |
+| Full-stack App | Web app that ties the three together | [Next.js] | 📋 Planned |
+
+## Data analysis
+
+- [air_quality_dataset_analysis](https://github.com/danielmontero1393/air_quality_dataset_analysis): air quality dataset exploration in Jupyter
+- [ada_coin_market](https://github.com/danielmontero1393/ada_coin_market): [one-line description]
+
+## Tech
+
+**Languages:** [Python, Java]
+**Tools:** [Docker, Jenkins, Git]
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/[tu-usuario])
