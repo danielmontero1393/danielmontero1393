@@ -63,10 +63,10 @@ My strength is combining **software engineering with data analytics**: I can bui
 ## Education
 
 - 🎓 **Master's in Data Analytics**, University of Niagara Falls Canada
-- 🎓 **Systems Engineering**, [universidad], Colombia
-- 📜 **Diploma in Enterprise Architecture**, [institución], Colombia
+- 🎓 **Systems Engineering**, Uniminuto, Colombia
+- 📜 **Diploma in Enterprise Architecture**, Uniminuto, Colombia
 
 ## Connect with Me
 
-- [LinkedIn](https://www.linkedin.com/in/[tu-usuario])
-- [tu-correo-personal]
+- [LinkedIn](https://www.linkedin.com/in/daniel-alberto-montero-baquero-a8a94888/)
+- [danielmontero1393@gmail.com]
